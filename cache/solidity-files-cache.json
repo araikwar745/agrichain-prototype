@@ -1,0 +1,40 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Users\\araik\\OneDrive\\Desktop\\CDS\\agrichain-prototype\\contracts\\ProductChain.sol": {
+      "lastModificationDate": 1762221309502,
+      "contentHash": "349a1f4a37c19e82fe3415ae8ded3991",
+      "sourceName": "contracts/ProductChain.sol",
+      "solcConfig": {
+        "version": "0.8.19",
+        "settings": {
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.19"
+      ],
+      "artifacts": [
+        "ProductChain"
+      ]
+    }
+  }
+}

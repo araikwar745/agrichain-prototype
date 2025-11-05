@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Organic Tomatoes",
+    "origin": "Green Valley Farm, Maharashtra",
+    "txHash": "0x671fac335ca9b728b4a12e6fac9df6aed2bb5a0227ac818dcbc38c050be53516",
+    "exists": true,
+    "registered": true
+  },
+  {
+    "id": 2,
+    "name": "Premium Wheat",
+    "origin": "Golden Fields Farm, Punjab",
+    "txHash": "0xf6f4364e98bccaa780ad4acba6ca7e955d9d51c00e49088dcaafd767319f9bb7",
+    "exists": true,
+    "registered": true
+  },
+  {
+    "id": 3,
+    "name": "Fresh Potatoes",
+    "origin": "Mountain Farm, Himachal Pradesh",
+    "txHash": "0xd153193fb798aaf9befde9e97adedee957dd6d4e53d542228626130648247a52",
+    "exists": true,
+    "registered": true
+  },
+  {
+    "id": 100,
+    "name": "Organic Rice",
+    "origin": "Paddy Fields, West Bengal",
+    "txHash": "0x192711402e21bbc10d99186f0bbf024a5767d000847545ba9c47815758c2fb2e",
+    "exists": true,
+    "registered": true
+  },
+  {
+    "id": 200,
+    "name": "Fresh Corn",
+    "origin": "Maize Farm, Karnataka",
+    "txHash": "0x6f28c09861dab35216f67ec3aa7c499ed44e09e6a5b93dafc391cd4ae8fdffa7",
+    "exists": true,
+    "registered": true
+  },
+  {
+    "id": 300,
+    "name": "Organic Spinach",
+    "origin": "Green Leaf Farm, Tamil Nadu",
+    "txHash": "0xfd15897c7e267eebe670cab983372668bc991a9584317f121e7c71872a83e039",
+    "exists": true,
+    "registered": true
+  }
+]
